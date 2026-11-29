@@ -110,3 +110,17 @@ body {
 .btn-glow:hover {
     box-shadow: 0 0 15px var(--neon-pink);
 }
+/* Estilos generales para celulares y pantallas pequeñas */
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+  
+  /* Haz que los contenedores o productos ocupen todo el ancho en móvil */
+  .container, .producto-card, header, footer {
+    width: 100% !important;
+    display: block;
+    box-sizing: border-box;
+  }
+}
